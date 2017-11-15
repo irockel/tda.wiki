@@ -10,6 +10,6 @@ The JDK will write the thread-dump to standard-out. E.g. if your application is 
 
 Since Sun's Java Version 1.5 JMX is bundled with the JDK. The JDK also includes a small JMX client application *JConsole*, which can be used to connect to a running application using JMX. TDA is available as a plugin for JConsole. JMX is also available with VisualVM, a new troubleshooting tool. included in recent Java VM's starting with 1.6. See *Application Analysis using JConsole* for detailed information on how to use JConsole with the TDA Plugin.
 
-###Using jstack
+### Using jstack
 
 Also starting with Sun's JDK 1.5 you can also request a thread dump using the JVM utility jstack. jstack prints the thread dump into the shell window where you called it. To use the dump in TDA, pipe the output into a log file and open this file. To analyze multiple dumps just append them to the log file. jstack also allows you to get thread dumps from javacore-files, either dumped on an *OutOfMemoryError* or using the JVM tool jmap. On the windows platform this tool is available starting with JDK 1.6. It is not available at all on the linux-ia64 platform.
